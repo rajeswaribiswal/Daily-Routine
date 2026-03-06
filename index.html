@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Day in My Life - Rajeswari Biswal</title>
+    <meta name="description" content="Explore the daily routine and study subjects of Rajeswari Biswal. Featuring insights into DSA, DBMS, JAVA, and Python.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header id="hero">
+        <div class="container hero-content">
+            <h1>A Day in My Life</h1>
+            <p>Rajeswari Biswal</p>
+            <div class="scroll-indicator">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+            </div>
+        </div>
+    </header>
+
+    <section id="routine">
+        <div class="container">
+            <h2 class="section-title">My Daily Routine</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="time">4:00 AM</span>
+                        <h3>Morning Routine</h3>
+                        <p>Starts with a quick stretch, followed by either a morning jog or a session of yoga to energize myself.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <span class="time">5:30 AM</span>
+                        <h3>Breakfast Time</h3>
+                        <p>Having a healthy breakfast, usually a smoothie or a bowl of oatmeal, to fuel my day.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="time">6:00 AM</span>
+                        <h3>Getting Ready</h3>
+                        <p>Packing lunch for work or school. By 6:30 AM, my bag is packed with essentials: laptop and books.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <span class="time">6:30 AM - 7:15 AM</span>
+                        <h3>The Commute</h3>
+                        <p>Listening to music or a podcast while traveling via college bus, bike, or public transport.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="time">7:30 AM</span>
+                        <h3>Morning at School</h3>
+                        <p>Quick check-in with colleagues and diving into daily tasks and projects by 10:00 AM.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <span class="time">11:30 AM</span>
+                        <h3>Mid-Morning Break</h3>
+                        <p>A quick chance to grab a coffee and recharge before the afternoon ahead.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="time">12:00 PM</span>
+                        <h3>Lunch Break</h3>
+                        <p>Relaxing and socializing with colleagues or friends. A brief walk refreshes me for the afternoon.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <span class="time">1:00 PM - 3:00 PM</span>
+                        <h3>Afternoon Session</h3>
+                        <p>Continuing tasks, meetings, or classes. Wrapping up and ensuring everything is in order by 3:00 PM.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="time">3:30 PM - 4:00 PM</span>
+                        <h3>Heading Home</h3>
+                        <p>Commuting back home and spending the evening relaxing, reading, or watching TV.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <span class="time">9:00 PM</span>
+                        <h3>Night Routine</h3>
+                        <p>Preparing for the next day. Skincare and meditation before heading to bed at 9:30 PM.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="subjects">
+        <div class="container">
+            <h2 class="section-title">Academic Focus</h2>
+            <div class="subjects-grid">
+                <div class="subject-card" onclick="openSubject('dsa')">
+                    <h3>DSA</h3>
+                    <p>Data Structures & Algorithms</p>
+                </div>
+                <div class="subject-card" onclick="openSubject('dbms')">
+                    <h3>DBMS</h3>
+                    <p>Database Management Systems</p>
+                </div>
+                <div class="subject-card" onclick="openSubject('java')">
+                    <h3>JAVA</h3>
+                    <p>Object-Oriented Programming</p>
+                </div>
+                <div class="subject-card" onclick="openSubject('python')">
+                    <h3>PYTHON</h3>
+                    <p>Automation & Machine Learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz">
+        <div class="container">
+            <h2 class="section-title">Routine Quiz</h2>
+            <div class="quiz-container">
+                <div class="quiz-item">
+                    1. I <input type="text" id="q1" placeholder="wake/wakes"> up in the morning.
+                </div>
+                <div class="quiz-item">
+                    2. You <input type="text" id="q2" placeholder="brush/brushes"> your teeth.
+                </div>
+                <div class="quiz-item">
+                    3. He <input type="text" id="q3" placeholder="gets/get"> dressed.
+                </div>
+                <div class="quiz-item">
+                    4. She <input type="text" id="q4" placeholder="eats/eat"> breakfast.
+                </div>
+                <div class="quiz-item">
+                    5. We <input type="text" id="q5" placeholder="pack/packs"> our backpacks.
+                </div>
+                <button class="btn" onclick="checkAnswers()">Check Answers</button>
+                <p id="quiz-result" style="margin-top: 20px; font-weight: bold; color: var(--primary-color);"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Rajeswari Biswal. All Rights Reserved.</p>
+            <p>Built with ❤️ and Antigravity.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
